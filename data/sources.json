@@ -1,0 +1,82 @@
+[
+  {
+    "title": "File:Johannes Vermeer - Het melkmeisje - Google Art Project.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "label": "genuine",
+    "file": "data/genuine/genuine_01.jpg"
+  },
+  {
+    "title": "File:1665 Girl with a Pearl Earring.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/1280px-1665_Girl_with_a_Pearl_Earring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+    "license": "Public domain",
+    "label": "genuine",
+    "file": "data/genuine/genuine_02.jpg"
+  },
+  {
+    "title": "File:Jan Vermeer - The Art of Painting - Google Art Project.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg/1280px-Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "label": "genuine",
+    "file": "data/genuine/genuine_03.jpg"
+  },
+  {
+    "title": "File:Johannes Vermeer - The lacemaker (c.1669-1671).jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg/1280px-Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_(c.1669-1671).jpg",
+    "license": "Public domain",
+    "label": "genuine",
+    "file": "data/genuine/genuine_04.jpg"
+  },
+  {
+    "title": "File:Vermeer The concert.JPG",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vermeer_The_concert.JPG/1280px-Vermeer_The_concert.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_concert.JPG",
+    "license": "Public domain",
+    "label": "genuine",
+    "file": "data/genuine/genuine_05.jpg"
+  },
+  {
+    "title": "File:EmmausgangersVanMeegeren1937.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/EmmausgangersVanMeegeren1937.jpg/1280px-EmmausgangersVanMeegeren1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:EmmausgangersVanMeegeren1937.jpg",
+    "license": "Public domain",
+    "label": "forgery",
+    "file": "data/forgery/forgery_01.jpg"
+  },
+  {
+    "title": "File:Cisterspelende vrouw, SK-A-4241.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Cisterspelende_vrouw%2C_SK-A-4241.jpg/1280px-Cisterspelende_vrouw%2C_SK-A-4241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Cisterspelende_vrouw,_SK-A-4241.jpg",
+    "license": "CC0",
+    "label": "forgery",
+    "file": "data/forgery/forgery_02.jpg"
+  },
+  {
+    "title": "File:Muzieklezende vrouw Brieflezende vrouw, SK-A-4240.jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Muzieklezende_vrouw_Brieflezende_vrouw%2C_SK-A-4240.jpg/1280px-Muzieklezende_vrouw_Brieflezende_vrouw%2C_SK-A-4240.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Muzieklezende_vrouw_Brieflezende_vrouw,_SK-A-4240.jpg",
+    "license": "CC0",
+    "label": "forgery",
+    "file": "data/forgery/forgery_03.jpg"
+  },
+  {
+    "title": "File:Smiling girl (Fake Vermeer).jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Smiling_girl_%28Fake_Vermeer%29.jpg/1280px-Smiling_girl_%28Fake_Vermeer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Smiling_girl_(Fake_Vermeer).jpg",
+    "license": "Public domain",
+    "label": "forgery",
+    "file": "data/forgery/forgery_04.jpg"
+  },
+  {
+    "title": "File:The Lacemaker (Fake Vermeer).jpg",
+    "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_Lacemaker_%28Fake_Vermeer%29.jpg/1280px-The_Lacemaker_%28Fake_Vermeer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page_url": "https://commons.wikimedia.org/wiki/File:The_Lacemaker_(Fake_Vermeer).jpg",
+    "license": "Public domain",
+    "label": "forgery",
+    "file": "data/forgery/forgery_05.jpg"
+  }
+]
